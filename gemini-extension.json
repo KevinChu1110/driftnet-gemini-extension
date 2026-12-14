@@ -1,0 +1,12 @@
+{
+  "contextFileName": "GEMINI.md",
+  "description": "Search, read, and save to your driftnet collection of saved links via the hosted driftnet MCP server (OAuth, Lite+ subscription, AI access opt-in).",
+  "mcpServers": {
+    "driftnet": {
+      "httpUrl": "https://driftnet-pro.vercel.app/mcp",
+      "timeout": 30000
+    }
+  },
+  "name": "driftnet",
+  "version": "0.1.0"
+}

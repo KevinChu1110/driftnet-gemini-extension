@@ -1,12 +1,16 @@
 {
   "contextFileName": "GEMINI.md",
-  "description": "Search, read, and save to your driftnet collection of saved links via the hosted driftnet MCP server (OAuth, Lite+ subscription, AI access opt-in).",
+  "description": "Search the links you saved in driftnet and save new ones. Needs the driftnet iPhone app, a Lite plan or above, and AI access turned on in the app.",
   "mcpServers": {
     "driftnet": {
-      "httpUrl": "https://driftnet-pro.vercel.app/mcp",
-      "timeout": 30000
+      "oauth": {
+        "scopes": ["mcp:read", "mcp:write"]
+      },
+      "timeout": 30000,
+      "type": "http",
+      "url": "https://api.driftnetapp.com/mcp"
     }
   },
   "name": "driftnet",
-  "version": "0.1.1"
+  "version": "0.2.0"
 }
